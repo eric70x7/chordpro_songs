@@ -1,10 +1,10 @@
 {t: Get It Hot}
 {st: AC/DC}
 {key: B}
-{metronome: 116}
+{metronome: 126}
 {duration: 2:34}
 {tag: BBB}
-{c: 116 BPM, 2:34}
+{c: 126 BPM, 2:34}
 {midi: CC0.0@2, PC10@2}
 
 {c:Duration 2:34}
