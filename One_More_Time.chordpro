@@ -1,0 +1,115 @@
+{t: One More Time}
+{st: Joe Jackson}
+{key: Bb}
+{metronome: 182}
+{duration: 3:15}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 3:15}
+{c:Tempo 182}
+
+{sop: Intro}
+[Gm] [Gm] [Gm] [Gm] x [Gm] [Gm] x x x x
+[Gm] [Gm] [Gm] [Gm] x [Gm] [Gm] x x x x
+[F] [F] [F] [F] x [F] [F] x x x x
+[F] [F] [F] [F] x [F] [F] x x x x
+{eop}
+
+{sop: Verse 1}
+[Gm]           [F]                  [Dm]                    [Eb]
+    Tell me one more time as I hold your hand, that you don't love me
+[Gm]          [F]                [Dm]                  [Eb]
+    Tell me one more time as teardrops start to fall
+[Bb]            [F]              [Dm]               [Eb]
+     Shout it to me and I'll shout it to the skies above me
+[Gm]          [F]                [Dm]                  [Eb]
+     That there was nothing after all
+{eop}
+
+{sop: Pre-Chorus}
+[Bb]    [Bb]    [F]
+Baby, baby, tell me that you never wanted my loving
+[Bb]    [Bb]    [F]                       [Dm]
+Baby, baby, tell me that you never, tell me, tell me,
+{eop}
+
+{soc}
+               [Gm]                 [Gm*]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+{eoc}
+
+{sop: Verse 2}
+[Gm]           [F]                     [Dm]           [Eb]
+     Tell me one more time that we never had a thing in common
+[Gm]           [F]                    [Dm]                 [Eb]
+     Tell me one more time as you turn and face the wall
+[Bb]           [F]                      [Dm]        [Eb]
+     Tell me I should know you were never my kind of woman
+[Gm]           [F]                [Dm]         [Eb]
+     Tell me we were fools to fall
+{eop}
+
+{sop: Pre-Chorus}
+[Bb]    [Bb]    [F]
+Baby, baby, tell me that you never wanted my loving
+[Bb]    [Bb]    [F]                       [Dm]
+Baby, baby, tell me that you never, tell me, tell me,
+{eop}
+
+{soc}
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+{eoc}
+
+{sop: Solo}
+{eop}
+
+{sop: Verse 3}
+[Gm]           [F]                  [Dm]              [Eb]
+     Tell me one more time your tears are only sad confusion
+[Gm]           [F]                 [Dm]             [Eb]
+     Tell me it's just been so long and that is all
+[Bb]           [F]                  [Dm]             [Eb]
+     Tell me one more time that love was only my illusion
+[Gm]             [F]              [Dm]              [Eb]
+     You never answered to my call
+{eop}
+
+{sop: Pre-Chorus}
+[Bb]    [Bb]    [F]
+Baby, baby, tell me that you never wanted my loving
+[Bb]    [Bb]    [F]                       [Dm]
+Baby, baby, tell me that you never, tell me, tell me,
+{eop}
+
+{soc}
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+{eoc}
+
+{sop: Outro}
+               [Gm]                 [Gm]
+One more time,     one more time
+                     [F]              [F]
+Say you're leaving,    say goodbye
+[F]   [F]    [Gm]
+One more time
+{eop}
