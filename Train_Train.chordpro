@@ -1,0 +1,65 @@
+{t: Train, Train}
+{st: Blackfoot}
+{key: A}
+{metronome: 122}
+{duration: 3:36}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 3:36}
+{c:Tempo 122}
+
+{sop: Intro}
+[E7]
+Oh, here it comes
+{eop}
+
+{sop: Verse 1}
+[A]     [E7]
+Well, train, train, take me on out of this town
+[D]      [A]            [E7]
+Train, train, Lord, take me on out of this town
+[B7]                     [D]     [A]                   [E7]
+Well, that woman I'm in love with, Lord, she's Memphis bound
+{eop}
+
+{sop: Verse 2}
+[A]     [E7]
+Well, leavin' here, I'm just a raggedy hobo
+[D]       [A]                [E7]
+Lord, I'm leaving here, I'm just a raggedy hobo
+[B7]                     [D]     [A]               [E7]
+Well, that woman I'm in love with, Lord, she's got to go
+{eop}
+
+{sop: Guitar Solo 1}
+[A] [E7] [A] [E7]
+[D] [A] [E7]
+{eop}
+
+{sop: Harmonica Solo}
+[A] [E7] [A] [E7]
+[D] [A] [E7]
+{eop}
+
+{sop: Verse 3}
+[E7]
+Well, goodbye pretty mama, get yourself a money man
+[D]               [A]           [E7]
+Goodbye, pretty mama, Lord, get yourself a money man
+[B7]
+You take that midnight train to Memphis
+[D]     [A]                [E7]
+ Lord, leave if you can
+[B7]
+Oh, take that midnight train to Memphis
+[D]     [A]                [E7]
+ Lord, leave if you can
+{eop}
+
+{sop: Guitar Solo 2}
+[A] [E7] [A] [E7]
+{eop}
+
+{sop: Outro}
+[A] [E7]
+{eop}
