@@ -5,7 +5,7 @@
 {duration: 2:43}
 {c: 167 BPM, 2:43}
 {midi: CC0.0@2, PC10@2}
-
+{tag: BBB}
 {c:Duration 2:47}
 {c:Tempo 164}
 

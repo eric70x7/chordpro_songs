@@ -4,7 +4,7 @@
 {metronome: 122}
 {duration: 3:36}
 {midi: CC0.0@2, PC10@2}
-
+{tag: BBB}
 {c:Duration 3:36}
 {c:Tempo 122}
 
