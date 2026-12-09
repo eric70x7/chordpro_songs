@@ -1,0 +1,102 @@
+{t: I Want You To Want Me}
+{st: Cheap Trick}
+{key: A}
+{metronome: 206}
+{duration: 3:44}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 3:44}
+{c:Tempo 206}
+
+{sop: Intro}
+[A]
+{eop}
+
+{sop: Verse 1}
+[G/A] [D/A] [A]  [A]                  [A/G#]
+         I want you to want me
+  [F#m]                [A/E]
+I need you to need me
+    [D]                  [A/C#]
+I'd love you to love me
+    [A]                    [A/G#]
+I'm begging you to beg me
+  [F#m]                [A/E]
+I want you to want me
+  [D]                  [A/C#]
+I need you to need me
+    [A]                  [A/G#]
+I'd love you to love me
+{eop}
+
+{sop: Pre-Chorus}
+     [F#m7]                   [B7]
+I'll shine up the old brown shoes
+     [G]                  [A]
+I'll put on a brand new shirt
+     [F#m7]                    [B7]
+I'll get home early from work
+          [G]             [F#m]
+If you say that you love   me
+{eop}
+
+{soc}
+[A]                                    [E]
+Didn't I, didn't I, didn't I see you crying?
+    [F#m]                                  [D7]
+Oh, didn't I, didn't I, didn't I see you crying?
+    [A]                                                        [E]
+Feeling all alone without a friend, you know you feel like dying
+    [F#m]                                  [D7]
+Oh, didn't I, didn't I, didn't I see you crying?
+{eoc}
+
+{sop: Verse 2}
+  [A]                  [A/G#]
+I want you to want me
+  [F#m]                [A/E]
+I need you to need me
+    [D]                  [A/C#]
+I'd love you to love me
+    [A]                    [A/G#]
+I'm begging you to beg me
+{eop}
+
+{sop: Pre-Chorus}
+     [F#m7]                   [B7]
+I'll shine up the old brown shoes
+     [G]                  [A]
+I'll put on a brand new shirt
+     [F#m7]                    [B7]
+I'll get home early from work
+          [G]             [F#m]
+If you say that you love   me
+{eop}
+
+{soc}
+[A]                                    [E]
+Didn't I, didn't I, didn't I see you crying?
+    [F#m]                                  [D7]
+Oh, didn't I, didn't I, didn't I see you crying?
+    [A]                                                        [E]
+Feeling all alone without a friend, you know you feel like dying
+    [F#m]                                  [D7]
+Oh, didn't I, didn't I, didn't I see you crying?
+[A] [E] [F#m] [D7]    [A]                                                        [E]
+          Feeling all alone without a friend, you know you feel like dying
+    [F#m]                                  [D7]
+Oh, didn't I, didn't I, didn't I see you crying?
+{eoc}
+
+{sop: Outro (Fade Out)}
+[A] [E] [F#m] [D7]  [A]                  [A/G#]
+          I want you to want me
+  [F#m]                [A/E]
+I need you to need me
+    [D]                  [A/C#]
+I'd love you to love me
+    [A]                    [A/G#]
+I'm begging you to beg me
+  [F#m]                [A/E]
+I want you to want me
+{eop}
