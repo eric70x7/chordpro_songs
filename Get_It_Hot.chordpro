@@ -7,8 +7,8 @@
 {c: 116 BPM, 2:34}
 {midi: CC0.0@2, PC10@2}
 
-{c:Duration 2:24}
-{c:Tempo 130}
+{c:Duration 2:34}
+{c:Tempo 116}
 
 {c:Intro}
 [B]
