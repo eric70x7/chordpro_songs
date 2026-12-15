@@ -1,14 +1,14 @@
 {t: Night Time Is the Right Time}
 {st: Creedence Clearwater Revival}
 {key: C}
-{metronome: 119}
+{metronome: 106}
 {duration: 3:09}
 {tag: BBB}
-{c: 119 BPM, 3:09}
+{c: 106 BPM, 3:09}
 {midi: CC0.0@2, PC10@2}
 
 {c:Duration 3:09}
-{c:Tempo 119}
+{c:Tempo 106}
 
 {sop: Intro}
 [C] [F] [C] [G]
