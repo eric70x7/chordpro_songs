@@ -3,8 +3,8 @@
 {key: A}
 {metronome: 136}
 {duration: 2:04}
-{tag: WL}
-{c: 136 BPM, 2:03}
+{tag: BBB}
+{c: 136 BPM, 2:04}
 {midi: CC0.0@2, PC10@2}
 
 {c:Duration 2:04}
