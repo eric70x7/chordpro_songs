@@ -9,8 +9,10 @@
 {midi: CC0.0@2, PC8@2}
 
 {sop: Intro}
+{c:Flute}
 [D] [Dsus2/C] [G] [D]
 [D] [Dsus2/C] [G] [D]
+{c:Guitar}
 [D] [Dsus2/C] [G] [D]
 [Dsus2/C] [G] [D] [Dsus2/C]
 [G]
@@ -40,11 +42,11 @@ What that woman, Lord
 [D]
 She been doing to me
 [Dsus2/C]
-Can't you see, Can't you see
+{soh}Can't you see, Can't you see
 [G]
 What that woman
 [D]
-She been doing to me
+She been doing to me{eoh}
 {eoc}
 
 {sop: Verse 2}
@@ -66,14 +68,15 @@ What that woman, Lord
 [D]
 She been doing to me
 [Dsus2/C]
-Can't you see, Can't you see
+{soh}Can't you see, Can't you see
 [G]
 What that woman
 [D]
-She been doing to me
+She been doing to me{eoh}
 {eoc}
 
 {sop: Solo 1}
+{c:Guitar Solo}
 [D] [Dsus2/C] [G] [D]
 [Dsus2/C] [G] [D]
 - - -
@@ -99,9 +102,9 @@ Can't you see, Whoo Can't you see
 [G]                          [D]
 What that woman she been doing to me
 [Dsus2/C]
-Can't you see, Cant you see
+{soh}Can't you see, Cant you see
 [G]                           [D]
-What that woman, she been doing to me
+What that woman, she been doing to me{eoh}
 {eoc}
 
 {sop: Solo 2}
@@ -133,7 +136,7 @@ What that woman
 [D]
 She been doing to me
 [G]
-Can't you see, Can't you see
+{soh}Can't you see, Can't you see
 What that woman
 [D]
 She been doing to me
@@ -148,7 +151,7 @@ Can't you see, Can't you see
 [G]
 What that woman
 [D]
-She been doing to me
+She been doing to me{eoh}
 {eoc}
 
 {sop: Outro}
