@@ -1,6 +1,6 @@
 {t: Travelin' Band}
 {st: Creedence Clearwater Revival}
-{key: F#}
+{key:E}
 {metronome: 165}
 {duration: 2:08}
 {midi: CC0.0@2, PC10@2}
@@ -9,103 +9,103 @@
 {c:Tempo 165}
 
 {sop: Intro}
-[C#] [B] [F#]
+[B] [A] [E]
 {eop}
 
 {sop: Verse 1}
-[F#]
+[E]
 Seven Thirty Seven comin' out of the sky.
-[F#]
+[E]
 Oh! Won't you take me down to Memphis on a midnight ride,
-[B]
+[A]
 I wanna move.
 {eop}
 
 {soc}
-[F#]
+[E]
 Playin' in a Travelin' Band.  Yeah!
-[C#]                   [B]
+[B]                   [A]
 Well, I'm flyin' 'cross the land, try'in' to get a hand,
-[C#]                       [F#]
+[B]                       [E]
 Playin' in a Travelin' Band.
 {eoc}
 
 {sop: Verse 2}
-[F#]
+[E]
 Take me to the hotel, Baggage gone, oh, well.
-[F#]
+[E]
 Come on, come on, won't you get me to my room,
-[B]
+[A]
 I wanna move.
 {eop}
 
 {soc}
-[F#]
+[E]
 Playin' in a Travelin' Band.  Yeah!
-[C#]                   [B]
+[B]                   [A]
 Well, I'm flyin' 'cross the land, try'in' to get a hand,
-[C#]                       [F#]
+[B]                       [E]
 Playin' in a Travelin' Band.
 {eoc}
 
 {sop: Verse 3}
-[F#]
+[E]
 Listen to the radio, Talkin' 'bout the last show.
-[F#]
+[E]
 Someone got excited, Had to call the State Militia,
-[B]
+[A]
 Wanna move.
 {eop}
 
 {soc}
-[F#]
+[E]
 Playin' in a Travelin' Band.  Yeah!
-[C#]                   [B]
+[B]                   [A]
 Well, I'm flyin' 'cross the land, try'in' to get a hand,
-[C#]                       [F#]
+[B]                       [E]
 Playin' in a Travelin' Band.
 WOW!
 {eoc}
 
 {sop: Solo 1}
-[B] [F#] [B] [C#]
+[A] [E] [A] [B]
 {eop}
 
 {sop: Verse 4}
-[F#]
+[E]
 Here we come again on a Saturday night
-[F#]
+[E]
 Oh with your fussin' and a fightin'
-[F#]
+[E]
 Won't you get me to the rhyme,
-[B]
+[A]
 I wanna move.
 {eop}
 
 {soc}
-[F#]
+[E]
 Playin' in a Travelin' Band.  Yeah!
-[C#]                   [B]
+[B]                   [A]
 Well, I'm flyin' 'cross the land, try'in' to get a hand,
-[C#]                       [F#]
+[B]                       [E]
 Playin' in a Travelin' Band.
 WOW!
 {eoc}
 
 {sop: Outro}
-[B] [F#] [B] [C#]           [F#]
+[A] [E] [A] [B]           [E]
          Oh! I'm playin' in a Travelin' Band;
-[F#]
+[E]
 Playin' in a Travelin' Band.
-[B]
+[A]
 Won't you get me, take me hand
-[F#]
+[E]
 Well, I'm playin' in a Travelin' Band,
-[C#]
-Well, I'm flyin' 'cross the land.
 [B]
+Well, I'm flyin' 'cross the land.
+[A]
 Tryin' to get a hand,
-[C#]                       [F#]
+[B]                       [E]
 Playin' in a Travelin' Band,  WOW!
-[B] [C#] [F#]
+[A] [B] [E]
 {eop}
