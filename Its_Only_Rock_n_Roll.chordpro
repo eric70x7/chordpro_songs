@@ -1,0 +1,61 @@
+{t: It's Only Rock 'n Roll}
+{st: The Rolling Stones}
+{key: E}
+{metronome: 129}
+{duration: 5:07}
+{tag: BBB}
+{c: 129 BPM, 5:07}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 5:07}
+{c:Tempo 129}
+
+{sop: Intro}
+[Riff]
+
+{sop: Verse 1}
+[E]If I could stick my hand in my heart
+I would spill it all over the stage
+Would it satisfy ya, would it slide on by ya,
+Would you think the boy is strange?
+Ain't he [A]str[G]ang[E]e?
+{eop}
+
+{sop: Verse 2}
+[E]If I could win ya, If I could sing ya
+a love song so divine
+would it be enough for your cheating heart
+if I broke down and cried?
+If I [A]cr[G]ie[E]d?
+{eop}
+
+{soc}
+I said [A]I know... it's only rock and roll, but I [E]like it
+[A]I know... it's only rock and roll,
+but I [E]like it, [D]like it, [A]yes I [E]do
+Oh well [A]I like it, I like it, I like it
+{eoc}
+
+{c:Guitar solo over E riff}
+
+{sop: Verse 1 (repeat)}
+[E]If I could stick my hand in my heart
+I would spill it all over the stage
+Would it satisfy ya, would it slide on by ya,
+Would you think the boy is strange?
+Ain't he [A]str[G]ang[E]e?
+{eop}
+
+{soc}
+I said [A]I know... it's only rock and roll, but I [E]like it
+[A]I know... it's only rock and roll,
+but I [E]like it, [D]like it, [A]yes I [E]do
+Oh well [A]I like it, I like it, I like it
+{eoc}
+
+{sop: Outro (repeat, with ad-libs, to fade)}
+I said [A]I know... it's only rock and roll, but I [E]like it
+[A]I know... it's only rock and roll,
+but I [E]like it, [D]like it, [A]yes I [E]do
+Oh well [A]I like it, I like it, I like it
+{eop}
