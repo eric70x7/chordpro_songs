@@ -1,0 +1,63 @@
+{t: Gimme Gimme Good Lovin'}
+{st: Crazy Elephant}
+{key: A}
+{metronome: 136}
+{duration: 2:04}
+{tag: BBB}
+{c: 136 BPM, 2:04}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 2:04}
+{c:Tempo 136}
+
+{sop: Intro}
+[A] [D] [A] // [D] [A] (x2)
+{eop}
+
+{sop: Verse 1}
+[A]                     [D] [A]                         [D] [A]  [D][A]
+From Atlanta, Georgia.....to the Gulf Stream water..
+                       [D]     [A]
+to Cal..ifor..nia, I'm gonna spend my life both night and day.
+{eop}
+
+{soc}
+      [G]                 [D]            [A]     [D] [A]  [D] [A]
+Say...gimme, gimme good lovin' every night.
+[G]                 [D]                 [A]
+Gimme, gimme good lovin', make it alright.
+                [D] [A]   [D] [A]
+Ha, ha, ha, ha, ha....
+{eoc}
+
+{sop: Verse 2}
+                      [D] [A]                          [D] [A]   [D] [A]
+To the girls in Frisco.....to the girls in New York,
+                             [D]     [A]
+to the girls in Texican, you gotta understand that baby,
+
+I'm your man.
+{eop}
+
+{soc}
+       [G]                 [D]            [A]     [D] [A]  [D] [A]
+I say, gimme, gimme good lovin' every night.
+[G]                 [D]                [A]
+Gimme, gimme good lovin', make it alright.
+                   [A] [D]   [A] [D]   [A] [D]   [A] [D]  [A].......
+Ha, ha, ha, ha, ha.....
+{eoc}
+
+{soc}
+       [G]                 [D]            [A]     [D] [A]  [D] [A]
+I say, gimme, gimme good lovin' every night.
+
+Gimme, gimme good lovin' make it alright.
+{eoc}
+
+{soc}
+       [G]                 [D]            [A]     [D] [A]  [D] [A]
+I say, gimme, gimme good lovin' every night.
+[G]                 [D]                [A]     [D] [A]   [D] [A]
+Gimme, gimme good lovin' make it alright. (Fade)
+{eoc}
