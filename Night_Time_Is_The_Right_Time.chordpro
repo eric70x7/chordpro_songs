@@ -1,0 +1,64 @@
+{t: Night Time Is the Right Time}
+{st: Creedence Clearwater Revival}
+{key: C}
+{metronome: 119}
+{duration: 3:09}
+{tag: BBB}
+{c: 119 BPM, 3:09}
+{midi: CC0.0@2, PC10@2}
+
+{c:Duration 3:09}
+{c:Tempo 119}
+
+{sop: Intro}
+[C] [F] [C] [G]
+{eop}
+
+{sop: Verse 1}
+[C]You know the night time, [F]is the right time
+[C]to be with the one you love, [G]now
+[C]You know the night time, [F]is the right time
+[C]to be with the one you love
+{eop}
+
+{soc}
+[G]Sing oh yeah, [F]oh yeah
+[C]I said now [F]oh yeah
+[C]I said oh [F]yeah
+[G]Well it's [C]alright
+{eoc}
+
+{sop: Verse 2}
+[C]They say the summer [F]days are made for
+[C]smiling in the sun
+But [C]lovers keep together, [F]keep together
+[C]till the night is done
+{eop}
+
+{soc}
+[G]Sing oh yeah, [F]oh yeah
+[C]I said now [F]oh yeah
+[C]I said oh [F]yeah
+[G]Well it's [C]alright
+{eoc}
+
+{sop: Verse 3}
+[C]You know the night time, [F]is the right time
+[C]to be with the one you love, [G]now
+[C]You know the night time, [F]is the right time
+[C]to be with the one you love
+{eop}
+
+{soc}
+[G]Sing oh yeah, [F]oh yeah
+[C]I said now [F]oh yeah
+[C]I said oh [F]yeah
+[G]Well it's [C]alright
+{eoc}
+
+{sop: Outro (to fade)}
+[G]Oh yeah, [F]oh yeah
+[C]I said now [F]oh yeah
+[C]I said oh [F]yeah
+[G]Well it's [C]alright
+{eop}
