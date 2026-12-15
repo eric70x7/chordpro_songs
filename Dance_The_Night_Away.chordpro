@@ -4,10 +4,10 @@
 {metronome: 130}
 {duration: 3:07}
 {tag: BBB}
-{c: 130 BPM, 3:07}
+{c: 130 BPM, 3:08}
 {midi: CC0.0@2, PC10@2}
 
-{c:Duration 3:07}
+{c:Duration 3:08}
 {c:Tempo 130}
 
 {sop: Intro 1}
