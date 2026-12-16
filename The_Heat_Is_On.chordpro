@@ -11,6 +11,7 @@
 {c:Tempo 150}
 
 {sop: Intro}
+{c:Sax Melody x2}
 [D]
 {eop}
 
@@ -27,6 +28,8 @@ just to stay alive
                      [D]
 'cause the heat is on
 {eop}
+
+{c:Sax Melody x1}
 
 {soc}
 [D]
@@ -48,8 +51,11 @@ tell me can you feel it?
 The heat is on the heat is on
 the heat is on
                   [G]            [D] [D]
-it's on the street the heat is on
+it's on the street the heat is {c:Hits} on
 {eoc}
+
+{c:Sax Melody x1}
+{c:Guitar Solo}
 
 {soc}
 [D]
@@ -71,7 +77,7 @@ tell me can you feel it?
 The heat is on the heat is on
 the heat is on
                   [G]            [D]
-it's on the street the heat is on
+it's on the street the heat is  {c:Hits} on
 {eoc}
 
 {sop: Verse 2}
@@ -87,9 +93,7 @@ when the heat's on you
 when the heat is on
 {eop}
 
-{sop: Interlude}
-[D]
-{eop}
+{c:Sax Melody x1}
 
 {soc}
 [D]
