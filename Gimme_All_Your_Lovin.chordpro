@@ -3,7 +3,7 @@
 {key: C}
 {metronome: 120}
 {duration: 3:59}
-{midi: CC0.0@2, PC10@2}
+{midi: CC0.0@2, PC11@2}
 {tag: BBB}{ipodid: }
 
 {c:Duration 3:59}
@@ -11,16 +11,21 @@
 
 {sop: Intro}
 [C5]
-
-
+{sot}
+E|-----------------------------
+B|-----------------------------
+G|-3-5----------3-3-----5-5-5--
+D|-----3--3-3---3-3---3-5-5-5--
+A|--------3-3---------3--------
+E|-----------------------------
+{eot}
 {eop}
+
 {sop: Verse 1}
-          [C5]
 I got to have a shot of what you got is oh so sweet
 You got to make it hot, like a boomerang I need a repeat
-
-
 {eop}
+
 {soc}
 [Bb5]                    [F5]
 Gimme all your lovin', all your hugs and kisses too
@@ -28,45 +33,40 @@ Gimme all your lovin', all your hugs and kisses too
    Gimme all your lovin', don't let up until we're through
 {eoc}
 
-
 {sop: Verse 2}
-           [C5]
 You got to whip it up and hit me like a ton of lead
 If I blow my top will you let it go to your head
-
-
 {eop}
+
 {soc}
 [Bb5]                    [F5]
 Gimme all your lovin', all your hugs and kisses too
 [C5] [Bb5]                    [F5]                            [C5] [C5]
-   Gimme all your lovin', don't let up until we're through
+Gimme all your lovin', don't let up until we're through
 {eoc}
-
 
 {sop: Solo}
+{c:Stutter x1}
+[Eb][Bb][Bb][Eb][Bb][Bb]
+
 [C5] [F5] [G5] [C5]
 [F5] [G5] [C5]
-
-
+{c:Stutter x2}
 {eop}
+
 {sop: Verse 3}
-           [C5]
 You got to move it up and use it like a screwball would
 You got to pack it up, work it like a new boy should
-
-
 {eop}
+
 {soc}
 [Bb5]                    [F5]
 Gimme all your lovin', all your hugs and kisses too
 [C5] [Bb5]                    [F5]                            [C5] [C5]
-   Gimme all your lovin', don't let up until we're through
+Gimme all your lovin', don't let up until we're through
 {eoc}
 
-
 {sop: Outro}
+{c:Double Stutter}
 [C5]
-
-
 {eop}
