@@ -11,21 +11,20 @@
 {c:Tempo 136}
 
 {sop: Intro}
-[A] [D] [A] // [D] [A] (x2)
+[A] [A] [D] [A]
 {eop}
 
 {sop: Verse 1}
 [A]                     [D] [A]                         [D] [A]  [D][A]
 From Atlanta, Georgia.....to the Gulf Stream water..
-                       [D]     [A]
 to Cal..ifor..nia, I'm gonna spend my life both night and day.
 {eop}
 
 {soc}
       [G]                 [D]            [A]     [D] [A]  [D] [A]
-Say...gimme, gimme good lovin' every night.
+Say...{soh}gimme, gimme good lovin' every night.
 [G]                 [D]                 [A]
-Gimme, gimme good lovin', make it alright.
+Gimme, gimme good lovin', make it alright.{eoh}
                 [D] [A]   [D] [A]
 Ha, ha, ha, ha, ha....
 {eoc}
@@ -41,23 +40,23 @@ I'm your man.
 
 {soc}
        [G]                 [D]            [A]     [D] [A]  [D] [A]
-I say, gimme, gimme good lovin' every night.
+I say, {soh}gimme, gimme good lovin' every night.
 [G]                 [D]                [A]
-Gimme, gimme good lovin', make it alright.
+Gimme, gimme good lovin', make it alright.{eoh}
                    [A] [D]   [A] [D]   [A] [D]   [A] [D]  [A].......
 Ha, ha, ha, ha, ha.....
 {eoc}
 
 {soc}
        [G]                 [D]            [A]     [D] [A]  [D] [A]
-I say, gimme, gimme good lovin' every night.
+I say, {soh}gimme, gimme good lovin' every night.
 
-Gimme, gimme good lovin' make it alright.
+Gimme, gimme good lovin' make it alright.{eoh}
 {eoc}
 
 {soc}
        [G]                 [D]            [A]     [D] [A]  [D] [A]
-I say, gimme, gimme good lovin' every night.
+I say, {soh}gimme, gimme good lovin' every night.
 [G]                 [D]                [A]     [D] [A]   [D] [A]
-Gimme, gimme good lovin' make it alright. (Fade)
+Gimme, gimme good lovin' make it alright.{eoh} (Fade)
 {eoc}

@@ -10,25 +10,29 @@
 {c:Duration 2:39}
 {c:Tempo 135}
 
+{sot}
+E|------------------------
+B|------------------------
+G|------------------------
+D|--------------------5-3-
+A|-5-5-3-5-3--3-5-5-3-----
+E|------------------------
+
+{eot}
 {sop: Intro}
 [D] [G] [F]
 {eop}
 
 {sop: Verse 1}
 [D] [G] [F]  [D]
-     I never met a girl
-             [G]    [F]            [D]                    [G] [F]
-Who makes me feel the way that you do you're alright
-   [D]                                   [G]
+I never met a girl
+Who makes me feel the way that you do {soh}youre alright{eoh}
 Whenever I'm asked who makes my dreams real
-[F]          [D]                        [G] [F]
-I say that you do you're outta sight
+I say that you do {soh}youre outta sight{eoh}
 {eop}
 
 {sop: Pre-Chorus}
-    [D]      [G]  [F]
-So, feefifofum
-[D]                            [G]   [F]
+Well tweedleydee, tweedleydum
 Look out baby, 'cause here I come
 {eop}
 
@@ -38,31 +42,21 @@ Look out baby, 'cause here I come
        [Gm]            [C7]
 So get ready, so get ready
 [F]                          [Bb]
- I'm gonna try to make you love me too
+ I'm gonna try to make you love me too 
        [Gm]            [C7]               [D]
-So get ready, so get ready here I come
+So {soh}get ready, so get ready here I come{eoh}
 {eoc}
 
-{sop: Interlude}
-[G]     [F]      [D]
-I'm on my way
-{eop}
-
 {sop: Verse 2}
-[G] [F]       [D]                             [G]
-   If you wanna play hide and seek with love
-[F]        [D]                    [G] [F]
-Let me remind you it's alright
-       [D]                               [G]   [F]
+[D] [G] [F]  [D]
+If you wanna play hide and seek with love
+Let me remind you {soh}it's alright{eoh}
 Of the lovin' you're gonna miss In the time
-            [D]                        [G] [F]
-it takes to find you it's outta sight
+it takes to find you {soh}youre outta sight{eoh}
 {eop}
 
 {sop: Pre-Chorus}
-    [D]                  [G]  [F]
 So, fiddleydee, fiddleydum
-[D]                             [G]   [F]
 Look out, baby, 'cause here I come
 {eop}
 
@@ -74,35 +68,25 @@ So get ready, so get ready
 [F]                          [Bb]
  I'm gonna try to make you love me too
        [Gm]            [C7]               [D]
-So get ready, so get ready here I come
+So {soh}get ready, so get ready here I come{eoh}
 {eoc}
 
-{sop: Interlude}
-[G]     [F]      [D]
-I'm on my way
-[G] [F] [D] [G] [F] [D]
-[G] [F]
-{eop}
-
 {sop: Bridge}
-[G] [A] [G] [A] [G] [A] [G]
+{c:Solo}
+{c:Intro x2, then}
+[G] [A]     [G] [A]     [G] [A]     [Bb] [A]
 {eop}
 
 {sop: Verse 3}
 [Bb] [A] [G]   [D]                           [G]
-      All my friends should want you too
-[F]       [D]                 [G] [F]
+All my friends should want you too
 I understand it be alright
-  [D]                             [G]
 I hope I get to you before they do
-[F]         [D]                        [G] [F]
 The way I planned it be outta sight
 {eop}
 
 {sop: Pre-Chorus}
-   [D]                    [G]  [F]
 So tweedleydee, tweedleydum
-[D]                            [G]   [F]
 Look out baby, 'cause here I come
 {eop}
 
